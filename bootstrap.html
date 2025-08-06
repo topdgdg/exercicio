@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script  src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"> </script>
+    <style>
+      body {
+         font-family: Arial, sans-serif;
+            background-color:  #407ff5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;   
+            margin: 0;
+      }
+    </style>
+</head>
+<body>  
+<form action="processarlogin.php" method="POST">
+  <div class="mb-3">
+    <label for="nome" >Nome completo</label>
+    <input type="text" class="form-control" id="nome" name="name" required>
+  </div>
+
+
+<div class="input-group mb-3">
+  <span class="input-group-text" id="basic-addon1">Identificação</span>
+  <input type="text" class="form-control" placeholder="CPF" aria-label="CPF" name="cpf" aria-describedby="basic-addon1">
+</div>
+
+
+<div class="input-group mb-3">
+  <input type="email" class="form-control" name="email">
+  <span class="input-group-text" id="basic-addon2">@examplo.com</span>
+      <div id="email" class="form-text"> We'll share your email with the ISIS.</div>
+</div>
+<div class="mb-3">
+    <label for="sword" class="form-label">Senha</label>
+    <input type="password" class="form-control" id="sword" name="sword">
+  </div>
+  
+  <div class="col-md-2">
+    <label for="cep" class="form-label">CEP</label>
+    <input type="text" class="form-control" id="cep" name="cep">
+  </div><br>
+
+<div class="input-group mb-3">
+  <span class="input-group-text" id="inputGroup-sizing-default">Escolaridade</span>
+  <input type="text" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-default" name="escola">
+</div>
+ <button type="submit" class="btn btn-primary">Submit</button>
+
+ </form>
+
+
+</body>
+</html>
